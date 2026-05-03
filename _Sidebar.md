@@ -9,4 +9,4 @@
 * [[Cenários de Teste — MVP 1 — Dossiê Otaku]]
 * [[Matriz de Rastreabilidade — MVP 1 — Dossiê Otaku]]
 * [[Definition of Ready (DoR) — Dossiê Otaku]]
-* [[Definition of Done (DoD) — Dossiê Otaku]]
+* [[Definition of Ready (DoR) --- Dossiê Otaku]]
