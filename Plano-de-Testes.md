@@ -1,5 +1,3 @@
-# Plano de Testes - MVP 1
-
 *Este documento detalha o escopo, os critérios de aceitação e os riscos associados à fase de testes do MVP 1 (Minimum Viable Product) da aplicação Dossiê Otaku.*
 
 ---
