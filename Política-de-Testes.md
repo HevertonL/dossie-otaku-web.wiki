@@ -1,5 +1,3 @@
-# Política de Testes
-
 *Documento baseado nas diretrizes da norma ISO-29119-3.*
 
 ## Histórico de Mudanças
