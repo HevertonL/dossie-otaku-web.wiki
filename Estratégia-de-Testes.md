@@ -1,5 +1,3 @@
-# Estratégia de Testes — Dossiê Otaku
-
 *Este documento define a abordagem técnica, as ferramentas e os níveis de teste aplicados para garantir a qualidade do Dossiê Otaku, com base no escopo do MVP 1, nas regras de negócio, nos endpoints documentados no Swagger e na automação existente.*
 
 ---
