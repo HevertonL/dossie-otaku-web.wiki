@@ -1,6 +1,6 @@
 ### 📚 Menu Principal
 * [[Home]]
-* [[Documentação da Aplicação ‐ Dossiê Otaku]]
+* [[Documentação da Aplicação]]
 
 ### 🛡️ Engenharia de Qualidade
 * [[QA ‐ Política de Testes]]
