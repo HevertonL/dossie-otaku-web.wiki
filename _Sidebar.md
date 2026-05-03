@@ -6,5 +6,5 @@
 * [[QA ‐ Política de Testes]]
 * [[QA ‐ Estratégia‐de‐Testes]]
 * [[QA ‐ Plano‐de‐Testes‐(MVP‐1)]]
-* [[Cenários de Teste — MVP 1 — Dossiê Otaku]]
+* [[Cenários de Teste - MVP 1]]
 * [[Matriz de Rastreabilidade — MVP 1 — Dossiê Otaku]]
