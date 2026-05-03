@@ -3,10 +3,10 @@
 * [[Documentação da Aplicação]]
 
 ### 🛡️ Engenharia de Qualidade
-* [[QA ‐ Política de Testes]]
-* [[QA ‐ Estratégia‐de‐Testes]]
-* [[QA ‐ Plano‐de‐Testes‐(MVP‐1)]]
-* [[Cenários de Teste ‐ MVP 1]]
-* [[Matriz de Rastreabilidade — MVP 1 — Dossiê Otaku]]
+* [[Política de Testes]]
+* [[Estratégia de Testes]]
+* [[Plano de Testes]]
+* [[Cenários de Teste]]
+* [[Matriz de Rastreabilidade]]
 * [[Definition of Ready (DoR)]]
 * [[Definition of Done (DoD)]]
