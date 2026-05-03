@@ -488,7 +488,7 @@ Feature: Fluxo ponta a ponta do usuário
 | Busca de animes            | API / E2E               | Alta       |
 | Detalhes do anime          | API / E2E               | Alta       |
 | Animes em destaque         | API / E2E               | Média      |
-| Listagem de dossiês        | API / E2E               | Alta       |
+| Listagem de dossiês        | API / E2E / k6          | Alta       |
 | Criação de dossiê          | API / E2E               | Alta       |
 | Proteção de rotas          | API / Segurança         | Alta       |
 | Fluxo ponta a ponta        | E2E                     | Alta       |
@@ -496,14 +496,50 @@ Feature: Fluxo ponta a ponta do usuário
 
 ---
 
+# Feature: Performance da API
+
+## Contexto
+
+Os testes de performance avaliam o comportamento do sistema sob carga, garantindo estabilidade, disponibilidade e tempo de resposta adequado para endpoints críticos.
+
+No MVP 1, o endpoint **GET `/dossiers/anime/{animeId}`** possui automação de performance utilizando **k6**, por ser uma rota diretamente ligada ao consumo de conteúdo da comunidade.
+
+---
+
+## Cenário: Performance da listagem de dossiês por anime
+
+```gherkin
+Feature: Performance da API
+
+  Scenario: Performance da listagem de dossiês por anime
+    Given que existem dossiês publicados para um anime
+    And múltiplos usuários acessam simultaneamente a listagem de dossiês
+    When realizam requisições para o endpoint de dossiês por anime
+    Then o sistema deve responder dentro do tempo aceitável
+    And não deve apresentar falhas sob carga
+```
+
+---
+
+## 📌 Observação
+
+Este cenário é validado por teste automatizado com **k6** no endpoint:
+
+```http
+GET /dossiers/anime/{animeId}
+```
+
+As métricas específicas de carga, duração, thresholds e tempo de resposta devem ser mantidas na Estratégia de Testes e/ou no script de performance.
+
+---
+
 ## ⚡ Cenários candidatos para Performance
 
-Os seguintes fluxos são candidatos para testes com k6:
+Além do endpoint já automatizado, os seguintes fluxos podem evoluir para testes de performance em próximos ciclos:
 
 - Login de usuários
 - Busca de animes
 - Consulta de detalhes de anime
-- Listagem de dossiês por anime
 - Criação de dossiê
 
 ---
