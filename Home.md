@@ -131,15 +131,15 @@ Atualmente o projeto roda em:
 
 ## 📌 Status da Documentação
 
-  Documento                   Status
-  --------------------------- ------------------
-  Home                        ✅ Completo
-  Documentação da Aplicação   ⏳ Em construção
-  Política de Testes          ✅ Completo
-  Estratégia de Testes        ✅ Completo
-  Plano de Testes             ✅ Completo
-  Cenários de Teste           ⏳ Pendente
-  Matriz de Rastreabilidade   ⏳ Pendente
+| Documento                   | Status           |
+|----------------------------|------------------|
+| Home                       | ✅ Completo       |
+| Documentação da Aplicação  | ⏳ Em construção  |
+| Política de Testes         | ✅ Completo       |
+| Estratégia de Testes       | ✅ Completo       |
+| Plano de Testes            | ✅ Completo       |
+| Cenários de Teste          | ⏳ Pendente       |
+| Matriz de Rastreabilidade  | ⏳ Pendente       |
 
 ------------------------------------------------------------------------
 
