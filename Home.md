@@ -1,3 +1,4 @@
+## Dossiê Otaku — Documentação Oficial
 Bem-vindo à documentação oficial do **Dossiê Otaku**, uma plataforma
 para amantes de anime compartilharem experiências, opiniões e análises
 (dossiês) sobre obras que marcaram suas jornadas.
