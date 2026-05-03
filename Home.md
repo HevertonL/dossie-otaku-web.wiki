@@ -96,11 +96,14 @@ O projeto é dividido em dois principais módulos:
 
 ### 🛡️ Engenharia de Qualidade
 
--   👉 \[\[QA ‐ Política de Testes\]\]
--   👉 \[\[QA ‐ Estratégia‐de‐Testes\]\]
--   👉 \[\[QA ‐ Plano‐de‐Testes‐(MVP‐1)\]\]
--   👉 \[\[Cenários de Teste - MVP 1\]\]
+-   👉 \[\[Política de Testes\]\]
+-   👉 \[\[Estratégia de Testes\]\]
+-   👉 \[\[Plano de Testes\]\]
+-   👉 \[\[Cenários de Teste\]\]
 -   👉 \[\[Matriz de Rastreabilidade\]\]
+-   👉 \[\[Definition of Done (DoD)\]\]
+-   👉 \[\[Definition of Ready (DoR)\]\]
+
 
 ------------------------------------------------------------------------
 
