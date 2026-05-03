@@ -8,4 +8,4 @@
 * [[QA ‐ Plano‐de‐Testes‐(MVP‐1)]]
 * [[Cenários de Teste - MVP 1]]
 * [[Matriz de Rastreabilidade — MVP 1 — Dossiê Otaku]]
-* [[Definition of Done (DoD) ‐ Dossiê Otaku]]
+* [[Definition of Done (DoD)]]
