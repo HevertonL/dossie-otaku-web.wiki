@@ -94,7 +94,7 @@ O projeto é dividido em dois principais módulos:
 
 ------------------------------------------------------------------------
 
-### 🧪 Engenharia de Qualidade
+### 🛡️ Engenharia de Qualidade
 
 -   👉 \[\[QA ‐ Política de Testes\]\]
 -   👉 \[\[QA -- Estratégia de Testes\]\]
